@@ -4,6 +4,8 @@ title: CV
 permalink: /cv/
 ---
 
-Download [PDF version](http://nitens.org/img/cvtex/cv_template_xetex_caslon.pdf). The PDF should be embedded underneath -- uses Google Docs for embedding and works if the PDF is on dropbox. Works sporadically if PDF is elsewhere too.
+Vous pouvez retrouver ci-dessous mon parcours académique, mes compétences et mes expériences de recherche.
 
-{% include embedpdf.html source="http://nitens.org/img/cvtex/cv_template_xetex_caslon.pdf" width=100 height=800 %}
+[ Télécharger mon CV au format PDF ]({{ '/assets/documents/cv_phd_stanislas_govers-1.pdf' | relative_url }})
+
+{% include embedpdf.html source="/assets/documents/cv_phd_stanislas_govers-1.pdf" width=100 height=800 %}
